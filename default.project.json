@@ -1,0 +1,46 @@
+{
+  "name": "ColosseumLegends",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "src/ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$path": "src/ServerScriptService"
+    },
+    "ServerStorage": {
+      "$path": "src/ServerStorage"
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/StarterPlayer/StarterCharacterScripts"
+      }
+    },
+    "StarterGui": {
+      "$path": "src/StarterGui"
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "FilteringEnabled": true,
+        "StreamingEnabled": false
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [0.35, 0.30, 0.22],
+        "OutdoorAmbient": [0.45, 0.40, 0.30],
+        "Brightness": 2,
+        "ClockTime": 14,
+        "FogColor": [0.85, 0.75, 0.55],
+        "FogStart": 200,
+        "FogEnd": 800,
+        "GeographicLatitude": 41.9
+      }
+    }
+  }
+}
